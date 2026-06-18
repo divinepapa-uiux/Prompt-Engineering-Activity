@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Delivery Hub",
+  "description": "An omnichannel e-commerce and delivery tracking platform styled with Clean Architecture for sellers, sales teams, and clients to manage storefronts, transactions, and live deliveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
